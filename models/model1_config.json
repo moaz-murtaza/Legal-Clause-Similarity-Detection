@@ -1,0 +1,15 @@
+{
+    "batch_size": 256,
+    "max_length": 50,
+    "num_epochs": 10,
+    "learning_rate": 0.003,
+    "weight_decay": 1e-05,
+    "patience": 3,
+    "vocab_max_size": 20000,
+    "vocab_min_freq": 5,
+    "subsample_ratio": 0.5,
+    "embedding_dim": 128,
+    "hidden_size": 64,
+    "num_layers": 1,
+    "dropout": 0.2
+}
